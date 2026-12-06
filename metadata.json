@@ -1,0 +1,6 @@
+{
+  "name": "Control Empaque OEE",
+  "description": "Sistema industrial mobile-first para control de producción de empaque, paradas de máquinas e indicadores OEE conectado a Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
